@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join BURN-OUT Fitness Studio, the fastest growing and best gym in Ondipudur. Get access to world-class equipment, certified trainers, and proven results. Book your free trial today!">
+    <title>BURN-OUT Fitness Studio | Best Gym in Ondipudur, Coimbatore</title>
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand"><img src="assets/Logo.png" alt="Burnout Gym"></a>
+            <button class="mobile-toggle">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="franchise.html">Franchise</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#free-trial" class="btn btn-primary" style="padding: 8px 16px; font-size: 1rem;">Free Trial</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-video-container">
+            <video id="hero-vid-1" class="hero-video active" muted playsinline autoplay>
+                <source src="assets/Hero page videos/opening 5 sec.mp4" type="video/mp4">
+            </video>
+            <video id="hero-vid-2" class="hero-video" muted playsinline loop>
+                <source src="assets/Hero page videos/second loop 5 sec video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content-left" data-aos="fade-right" data-aos-duration="1000">
+            <span class="hero-subtitle" style="display: block; margin-bottom: 10px; color: var(--color-primary); font-weight: bold; letter-spacing: 2px;">BEST GYM IN TAMIL NADU - RESULTS GUARANTEED</span>
+            <h1 class="hero-title" style="text-align: left;">We Help you to <span class="text-primary">Transform</span> your body in <span class="text-primary">90</span> days</h1>
+            <p class="hero-desc" data-aos="fade-up" data-aos-delay="200" style="margin-left: 0; text-align: left;">10,000+ Members Transform Their Lives at Tamil Nadu's #1 Fitness Destination</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400" style="justify-content: flex-start;">
+                <a href="#free-trial" class="btn btn-primary">START YOUR TRANSFORMATION</a>
+                <a href="about.html" class="btn btn-outline" style="background: rgba(255,255,255,0.1); border-color: white; color: white;">Explore More</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="container" style="position: relative; z-index: 10;">
+        <div class="stats-grid">
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="stat-num">25+</div>
+                <div class="stat-label">Outlets Across India</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="stat-num">10,000+</div>
+                <div class="stat-label">Satisfied Clients</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-num">10+</div>
+                <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="stat-num">300+</div>
+                <div class="stat-label">Best Equipments in Each Branch</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fastest Growing Gym Mobile Look / Marquee -->
+    <section class="section" style="padding-bottom: 0;">
+        <div class="container text-center" style="margin-bottom: var(--space-xl);">
+            <h1 class="section-title" style="margin-bottom: var(--space-sm);">FASTEST GROWING GYM</h1>
+            <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
+                <a href="#free-trial" class="btn btn-primary">Claim your free trial</a>
+                <a href="branches.html" class="btn btn-outline">Find nearest branch</a>
+            </div>
+        </div>
+        
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span>FREE TRIAL AT ALL 25+ OUTLETs</span>
+                <span>·</span>
+                <span>BOOK NOW</span>
+                <span>·</span>
+                <span>JOIN TAMIL NADU'S #1 FITNESS CHAIN</span>
+                <span>FREE TRIAL AT ALL 25+ OUTLETs</span>
+                <span>·</span>
+                <span>BOOK NOW</span>
+                <span>·</span>
+                <span>JOIN TAMIL NADU'S #1 FITNESS CHAIN</span>
+                <span>FREE TRIAL AT ALL 25+ OUTLETs</span>
+                <span>·</span>
+                <span>BOOK NOW</span>
+                <span>·</span>
+                <span>JOIN TAMIL NADU'S #1 FITNESS CHAIN</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 Icons Section -->
+    <section class="section" style="padding-top: 60px; padding-bottom: 60px;">
+        <div class="container" style="max-width: 1400px;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center;">
+                <!-- Icon 1 -->
+                <div data-aos="fade-up" data-aos-delay="0">
+                    <svg viewBox="0 0 24 24" width="60" height="60" stroke="var(--color-primary)" stroke-width="1.5" fill="var(--color-primary)" stroke-linejoin="round" style="margin-bottom: 20px;">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <h3 style="color: var(--color-primary); font-size: 1.25rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px;">Stylish Interior</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; margin: 0; line-height: 1.5;">Our Fitness Studios are Designed to make you feel motivated & energetic</p>
+                </div>
+                <!-- Icon 2 -->
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <svg viewBox="0 0 24 24" width="60" height="60" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                        <line x1="6" y1="5" x2="6" y2="19"></line>
+                        <line x1="18" y1="5" x2="18" y2="19"></line>
+                        <line x1="2" y1="9" x2="10" y2="9"></line>
+                        <line x1="2" y1="15" x2="10" y2="15"></line>
+                        <line x1="14" y1="9" x2="22" y2="9"></line>
+                        <line x1="14" y1="15" x2="22" y2="15"></line>
+                        <line x1="8" y1="12" x2="16" y2="12"></line>
+                    </svg>
+                    <h3 style="color: var(--color-primary); font-size: 1.25rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px;">Best Equipments</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; margin: 0; line-height: 1.5;">BURN-OUT provides you with the World Class Proffesional Equipments</p>
+                </div>
+                <!-- Icon 3 -->
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <svg viewBox="0 0 24 24" width="60" height="60" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>
+                    <h3 style="color: var(--color-primary); font-size: 1.25rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px;">Affordability</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; margin: 0; line-height: 1.5;">We have the best pricing in the market. Making Gym Accessible to all.</p>
+                </div>
+                <!-- Icon 4 -->
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <svg viewBox="0 0 24 24" width="60" height="60" stroke="var(--color-primary)" stroke-width="2" fill="var(--color-primary)" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                        <polyline points="16 11 18 13 22 9" fill="none" stroke="white" stroke-width="3"></polyline>
+                    </svg>
+                    <h3 style="color: var(--color-primary); font-size: 1.25rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px;">Proffesional Trainers</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.05rem; margin: 0; line-height: 1.5;">We have the top professional trainers who will help you with your goals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Numbers Bar -->
+    <section class="section" style="padding: 40px 0; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); background: var(--color-bg);">
+        <div class="container" style="max-width: 1400px;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); text-align: center; gap: 20px;">
+                <div style="border-right: 1px solid var(--color-border); padding: 0 10px;">
+                    <h3 style="font-size: 2.5rem; color: white; margin-bottom: 5px;">25+</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.1rem; margin: 0;">Outlets Across India</p>
+                </div>
+                <div style="border-right: 1px solid var(--color-border); padding: 0 10px;">
+                    <h3 style="font-size: 2.5rem; color: white; margin-bottom: 5px;">10,000+</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.1rem; margin: 0;">Satisfied Clients</p>
+                </div>
+                <div style="border-right: 1px solid var(--color-border); padding: 0 10px;">
+                    <h3 style="font-size: 2.5rem; color: white; margin-bottom: 5px;">10+</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.1rem; margin: 0;">Years of Experience</p>
+                </div>
+                <div style="padding: 0 10px;">
+                    <h3 style="font-size: 2.5rem; color: white; margin-bottom: 5px;">300+</h3>
+                    <p style="color: var(--color-text-muted); font-size: 1.1rem; margin: 0;">Best Equipments in Each Branch</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Burn-Out -->
+    <section class="section" style="padding: 80px 0;">
+        <div class="container" style="max-width: 1400px;">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center;">
+                <div style="flex: 1; min-width: 300px;" data-aos="fade-right">
+                    <h2 style="color: var(--color-primary); text-transform: uppercase; font-size: 2.5rem; margin-bottom: 30px;">ABOUT BURN-OUT FITNESS STUDIO</h2>
+                    <p style="color: var(--color-text-muted); font-size: 1.15rem; margin-bottom: 25px; line-height: 1.8;">In 2016, Fahad Jahangir opened a small fitness studio in Saligramam, Chennai. Not because he wanted to start a business. Because he believed Tamil Nadu deserved a gym that was honest, effective, and genuinely invested in members' transformation—not just membership fees.</p>
+                    <p style="color: var(--color-text-muted); font-size: 1.15rem; margin-bottom: 25px; line-height: 1.8;">People came. They got results. They told their friends. One year later, the first franchise opened. Then another. Today, 25 locations across Tamil Nadu aren't luck—they're proof that a genuine product builds its own momentum. We're not just a gym. We're Tamil Nadu's fitness movement.</p>
+                </div>
+                <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;" data-aos="fade-left">
+                    <img src="assets/fahad2.jpg" alt="Fahad Jahangir" style="max-width: 100%; border-radius: 8px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why We're The Best -->
+    <section class="section" style="padding: 80px 0;">
+        <div class="container" style="max-width: 1400px;">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center; flex-direction: row-reverse;">
+                <div style="flex: 1; min-width: 300px;" data-aos="fade-left">
+                    <h2 style="color: var(--color-primary); text-transform: uppercase; font-size: 2.5rem; margin-bottom: 30px;">WHY WE'RE THE TAMIL NADU'S BEST FITNESS STUDIO</h2>
+                    <p style="color: var(--color-text-muted); font-size: 1.15rem; margin-bottom: 25px; line-height: 1.8;">At Burnout Fitness Studio, transformation goes beyond weight loss and muscle gain. We believe fitness has the power to improve confidence, strengthen discipline, and create lasting positive change in every aspect of life. Through expert guidance, personalized training, and a supportive community, we help individuals break barriers, achieve their goals, and become the strongest version of themselves—both physically and mentally.</p>
+                </div>
+                <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;" data-aos="fade-right">
+                    <img src="assets/burn-out-anna-nagar-west-anna-nagar-west-chennai-gyms-x4htgza2ib.webp" alt="Gym Floor" style="max-width: 100%; border-radius: 8px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Collage Section -->
+    <section class="section collage-section" style="padding-top: 0;">
+        <div class="container" style="max-width: 1400px;">
+            <div class="collage-grid">
+                <!-- Top Left: Zumba -->
+                <div class="collage-item collage-wide" style="background-image: url('assets/Zumba%20Classes.png');" data-aos="fade-up" data-aos-delay="0">
+                    <div class="collage-overlay"></div>
+                    <div class="collage-content">
+                        <h2>ZUMBA CLASSES</h2>
+                        <a href="#free-trial" class="btn btn-primary collage-btn">CHECK FREE TRIAL AVAILABILITY <span>&gt;</span></a>
+                    </div>
+                </div>
+                <!-- Top Right: Kickboxing -->
+                <div class="collage-item collage-square" style="background-image: url('assets/Kickboxing.png');" data-aos="fade-up" data-aos-delay="100">
+                    <div class="collage-overlay"></div>
+                    <div class="collage-content">
+                        <h2>KICKBOXING</h2>
+                        <a href="#free-trial" class="btn btn-primary collage-btn">CHECK FREE TRIAL AVAILABILITY <span>&gt;</span></a>
+                    </div>
+                </div>
+                <!-- Bottom Left: Open Gym -->
+                <div class="collage-item collage-square" style="background-image: url('assets/Open%20Gym.png');" data-aos="fade-up" data-aos-delay="200">
+                    <div class="collage-overlay"></div>
+                    <div class="collage-content">
+                        <h2>OPEN GYM</h2>
+                        <a href="#pricing" class="btn btn-primary collage-btn">CHECK PRICING <span>&gt;</span></a>
+                    </div>
+                </div>
+                <!-- Bottom Right: 1-on-1 -->
+                <div class="collage-item collage-wide" style="background-image: url('assets/1-on-1%20Training.png');" data-aos="fade-up" data-aos-delay="300">
+                    <div class="collage-overlay"></div>
+                    <div class="collage-content">
+                        <h2>1-ON-1 TRAINING</h2>
+                        <a href="#free-trial" class="btn btn-primary collage-btn">BOOK A FREE TRIAL <span>&gt;</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section" style="background: #0f0f0f; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+        <div class="container">
+            <h2 class="section-title">BURN-OUT GYM MEMBERSHIP PRICING</h2>
+            <p class="text-center" style="margin-bottom: var(--space-md); color: var(--color-text-muted); font-size: 1.2rem;">Only Annual Plans Because Dreams are Achieved through Consistency & Determination</p>
+            <div style="display: flex; justify-content: center; margin-bottom: var(--space-xl);">
+                <span class="btn btn-primary" style="pointer-events: none; padding: 8px 20px;">₹15,000 Annually Base</span>
+            </div>
+
+            <!-- Discount List -->
+            <div style="max-width: 600px; margin: 0 auto var(--space-xl); background: var(--color-card-bg); padding: var(--space-md); border-radius: 8px; border: 1px solid var(--color-border);">
+                <ul class="plan-features" style="margin-bottom: 0;">
+                    <li><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span style="font-size: 1.1rem; color: white;">Get Discount for <span style="text-decoration: underline;">Women</span></span></li>
+                    <li><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span style="font-size: 1.1rem; color: white;">Get Discount for <span style="text-decoration: underline;">Couples</span></span></li>
+                    <li><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span style="font-size: 1.1rem; color: white;">Get Corporate Discounts</span></li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+                <h2 class="section-title" style="margin-bottom: var(--space-xs); font-size: 2rem;">Affordable Plans. Real Results. No Hidden Fees.</h2>
+                <p style="color: var(--color-text-muted);">Join thousands of members transforming at Tamil Nadu's best gym</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- BURN Plan -->
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="0">
+                    <h3 class="plan-name">BURN</h3>
+                    <p class="plan-desc">Weight Loss Focus<br><br><span style="color: white; font-style: italic;">"Burn the fat. Keep the energy. See results in 30 days."</span></p>
+                    <div class="plan-price">₹18,999</div>
+                    <span class="plan-period">₹1,583 / month</span>
+                    <ul class="plan-features">
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Full Gym Access (Cardio equipment focus) - Unlimited</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Zumba - 12 sessions</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Aerobics / Cardio Classes - 12 sessions</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Diet Guidance Sheet - On joining</span></li>
+                    </ul>
+                    <a href="#free-trial" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+                </div>
+                <!-- FORGE Plan -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <h3 class="plan-name">FORGE</h3>
+                    <p class="plan-desc">Self Improvement<br><br><span style="color: white; font-style: italic;">"Stronger body. Sharper mind. Unstoppable confidence."</span></p>
+                    <div class="plan-price">₹19,999</div>
+                    <span class="plan-period">₹1,666 / month</span>
+                    <ul class="plan-features">
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Full Gym Access - Unlimited</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Kickboxing - 12 sessions</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Basic Fitness Assessment - On joining</span></li>
+                    </ul>
+                    <a href="#free-trial" class="btn btn-primary" style="width: 100%;">Select Plan</a>
+                </div>
+                <!-- PERFORM Plan -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">PERFORM</h3>
+                    <p class="plan-desc">PT + Full Gym Access<br><br><span style="color: white; font-style: italic;">"Your own coach. Your own schedule. No wasted hours."</span></p>
+                    <div class="plan-price">₹44,999</div>
+                    <span class="plan-period">₹3,749 / month</span>
+                    <ul class="plan-features">
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Full Gym Access - Unlimited</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Personal Training (1-on-1) - 12 sessions</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Monthly Progress Check-in - 1/month</span></li>
+                        <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Priority Slot Booking - Included</span></li>
+                    </ul>
+                    <a href="#free-trial" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate and Combo Offers -->
+    <section class="section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card" style="padding: var(--space-xl);">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-md);">Corporate Wellness Program</h2>
+                    <p style="color: var(--color-text-muted); margin-bottom: var(--space-md); font-size: 1.1rem;">A healthy workforce is the foundation of a successful organization. At Burnout Fitness Studio, our Corporate Wellness Program is designed to improve employee well-being, boost productivity, and foster a positive workplace culture. Through customized fitness sessions, wellness workshops, and health-focused initiatives, we help organizations invest in their most valuable asset—their people.</p>
+                    <p style="color: white; font-weight: 600; margin-bottom: var(--space-lg);">Boost your employee's productivity and health today.</p>
+                    <a href="#free-trial" class="btn btn-outline">Enquire Now</a>
+                </div>
+                <div class="feature-card" style="padding: var(--space-xl);">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-md);">Combo Offers for Couples</h2>
+                    <p style="color: var(--color-text-muted); margin-bottom: var(--space-lg); font-size: 1.1rem;">Stay motivated, support each other's journey, and enjoy a healthier lifestyle as a team. Working out with a partner not only makes fitness more enjoyable but also helps build consistency, accountability, and lasting results. Fitness is better when shared. Our Couples Combo Offer allows you and your partner to train together, stay inspired, and celebrate every milestone side by side. Enjoy special membership benefits while building strength, confidence, and healthier habits together.</p>
+                    <a href="#free-trial" class="btn btn-outline">Get Discounted Packages</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="free-trial" class="section" style="background: var(--color-bg); position: relative;">
+        <div class="container" style="max-width: 600px; position: relative; z-index: 10;">
+            <div class="stat-card" style="padding: var(--space-xl); background: rgba(17, 17, 17, 0.95); border-color: var(--color-primary);">
+                <h2 class="section-title" style="margin-bottom: var(--space-xs);">Claim Your <span class="text-primary">Free Trial</span></h2>
+                <p class="text-center" style="margin-bottom: var(--space-lg); color: var(--color-text-muted);">Book a free session at our Ondipudur branch today.</p>
+                
+                <form id="trial-form">
+                    <div class="form-group">
+                        <label class="form-label" for="tf-name">Full Name</label>
+                        <input type="text" id="tf-name" class="form-control" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="tf-phone">Phone Number</label>
+                        <input type="tel" id="tf-phone" class="form-control" required placeholder="+91 98765 43210">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="tf-plan">Interested In</label>
+                        <select id="tf-plan" class="form-control">
+                            <option value="Free Trial - Open Gym">Free Trial - Open Gym</option>
+                            <option value="BURN Plan (Weight Loss)">BURN Plan (Weight Loss)</option>
+                            <option value="FORGE Plan (Kickboxing)">FORGE Plan (Kickboxing)</option>
+                            <option value="PERFORM Plan (Personal Training)">PERFORM Plan (Personal Training)</option>
+                            <option value="Corporate / Couples">Corporate / Couples Discount</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: var(--space-md);">Generate Digital Pass</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/Burnout-Logo.png" alt="Burnout Logo" style="max-width: 200px; margin-bottom: var(--space-md);">
+                    <h2 style="font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; margin-bottom: 5px;">BURN-OUT Fitness Studio</h2>
+                    <p style="color: var(--color-text-muted);">Fastest Growing GYM brand in Tamil Nadu that is built for Busy People. Turning Dreams Into Achievements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="#">GALLERY</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                        <li><a href="branches.html">BRANCHES</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opportunities</h4>
+                    <ul class="footer-links">
+                        <li><a href="branches.html">Branches</a></li>
+                        <li><a href="franchise.html">Franchising</a></li>
+                        <li><a href="refund-policy.html">Refund Policy</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Corporate Office</h4>
+                    <ul class="footer-links">
+                        <li>BURN-OUT Corporate Office,<br>Koyambedu, Chennai - 600092</li>
+                        <li style="margin-top: 10px;"><a href="mailto:info@burnoutfitnessstudio.com">info@burnoutfitnessstudio.com</a></li>
+                        <li><a href="tel:+917339411222">+91 73394 11222</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div style="display: flex; gap: 15px; margin-top: 15px;">
+                        <a href="https://youtube.com/@burnoutunisexfitnessstudio?si=ApV-qEJENNcSGJVc" style="color: white; transition: color 0.3s;" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='white'">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/burnoutondipudur/" style="color: white; transition: color 0.3s;" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='white'">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85c.15-3.23 1.66-4.77 4.92-4.92 1.27-.06 1.64-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07c-4.27.2-5.78 1.71-5.98 5.98C1.01 8.33 1 8.74 1 12s.01 3.67.07 4.95c.2 4.27 1.71 5.78 5.98 5.98 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c4.27-.2 5.78-1.71 5.98-5.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.27-1.71-5.78-5.98-5.98C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm5.22-9.6a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/burnoutunisexfitnessstudio" style="color: white; transition: color 0.3s;" onmouseover="this.style.color='var(--color-primary)'" onmouseout="this.style.color='white'">
+                            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M22.67 0H1.33C.6 0 0 .6 0 1.33v21.34C0 23.4.6 24 1.33 24h11.49v-9.28H9.69v-3.62h3.13V8.41c0-3.1 1.89-4.79 4.66-4.79 1.33 0 2.46.1 2.8.14v3.24l-1.92.01c-1.5 0-1.79.72-1.79 1.76v2.31h3.58l-.47 3.62h-3.11V24h6.11c.73 0 1.33-.6 1.33-1.33V1.33C24 .6 23.4 0 22.67 0z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; Copyright Burn-Out Unisex Fitness Studio 2026 - All Rights Reserved.<br>
+                <a href="#" class="rks-studio-link" style="color: var(--color-primary); text-decoration: none; margin-top: 5px; display: inline-block; font-size: 0.9rem;">made by RKS-Studio</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917339411222" target="_blank" class="whatsapp-float">
+        <img src="assets/WhatsApp-Logo.wine_-scaled-e1780127563244.png" alt="WhatsApp">
+    </a>
+
+    <!-- Digital Ticket Modal -->
+    <div id="ticket-modal" class="modal-overlay">
+        <div class="ticket-card">
+            <button class="close-modal">&times;</button>
+            <div class="ticket-header">
+                <h3 style="font-size: 1.5rem; margin-bottom: 5px;">VIP FREE PASS</h3>
+                <p style="font-family: 'Barlow', sans-serif; font-size: 0.9rem; opacity: 0.9;">Ondipudur Branch</p>
+            </div>
+            <div class="ticket-body">
+                <div class="qr-placeholder">
+                    <!-- QR code injected via JS -->
+                </div>
+                <p style="color: var(--color-text-muted); font-size: 0.9rem;">Show this QR code at the reception</p>
+                
+                <div class="ticket-details">
+                    <div>
+                        <div class="detail-label">Name</div>
+                        <div class="detail-value" id="ticket-name">John Doe</div>
+                    </div>
+                    <div>
+                        <div class="detail-label">Date Issued</div>
+                        <div class="detail-value" id="ticket-date">10/10/2026</div>
+                    </div>
+                    <div style="grid-column: 1 / -1; margin-top: 5px;">
+                        <div class="detail-label">Plan / Interest</div>
+                        <div class="detail-value text-primary" id="ticket-plan">Free Trial</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Video logic
+        const vid1 = document.getElementById('hero-vid-1');
+        const vid2 = document.getElementById('hero-vid-2');
+
+        if(vid1 && vid2) {
+            vid1.addEventListener('ended', () => {
+                vid1.classList.remove('active');
+                vid2.classList.add('active');
+                vid2.play();
+            });
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
