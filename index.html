@@ -8,6 +8,30 @@
     <!-- AOS Animation CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        .mobile-only-section { display: none !important; }
+        @media (max-width: 768px) {
+            .mobile-only-section { display: block !important; }
+            .desktop-only-section { display: none !important; }
+            /* Swiper resets */
+            .swiper-slide { height: auto; display: flex; }
+            .swiper-pagination-bullet { background: white !important; }
+            .swiper-pagination-bullet-active { background: var(--color-primary) !important; }
+            .swiper { padding-bottom: 40px !important; }
+            /* Transformation Carousel */
+            .transformation-card { background: #111; border: 1px solid var(--color-border); padding: 15px; border-radius: 12px; text-align: center; width: 100%; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+            .transformation-card img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 15px; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+            .transformation-badge { display: inline-block; background: var(--color-primary); color: white; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 0.9rem; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px; }
+            /* Pricing Accordion */
+            .pricing-card-mobile { background: #111; border: 1px solid var(--color-border); border-radius: 8px; padding: 15px; margin-bottom: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+            .pricing-features-accordion { display: none; margin-top: 15px; border-top: 1px solid #333; padding-top: 15px; }
+            .accordion-btn { background: none; border: none; color: var(--color-primary); width: 100%; text-align: left; padding: 10px 0; font-size: 1.1rem; cursor: pointer; display: flex; justify-content: space-between; font-family: var(--font-body); }
+            /* Review Cards */
+            .review-card { background: rgba(255,255,255,0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); padding: 25px; border-radius: 8px; text-align: left; width: 100%; }
+            .review-stars { color: gold; margin-bottom: 15px; font-size: 1.2rem; }
+        }
+    </style>
 </head>
 <body>
     <!-- Navbar -->
@@ -27,8 +51,8 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="hero">
+    <!-- Desktop Hero Section -->
+    <header class="hero desktop-only-section">
         <div class="hero-video-container">
             <video id="hero-vid-1" class="hero-video active" muted playsinline autoplay>
                 <source src="assets/Hero page videos/opening 5 sec.mp4" type="video/mp4">
@@ -49,8 +73,31 @@
         </div>
     </header>
 
+    <!-- Mobile Hero Section -->
+    <header class="hero mobile-only-section" style="background-image: url('assets/mobile%20home%20page%20hero%20bg.jpg'); background-size: cover; background-position: center; position: relative; min-height: 100vh; width: 100%; overflow: hidden;">
+        
+        <!-- Content placed at absolute bottom -->
+        <div style="position: absolute; bottom: 50px; left: 0; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 20px; z-index: 2;">
+            
+            <!-- Text -->
+            <div style="text-align: center; width: 100%;" data-aos="fade-up" data-aos-duration="1000">
+                <h1 style="font-family: 'Barlow Condensed', 'Inter', sans-serif; font-weight: 900; text-transform: uppercase; line-height: 1.05; margin: 0; display: flex; flex-direction: column; align-items: center; letter-spacing: 1px;">
+                    <span style="color: white; font-size: 3.5rem;">WORLD CLASS</span>
+                    <span style="color: var(--color-primary); font-size: 3.5rem;">GYM IN</span>
+                    <span style="color: white; font-size: 3.5rem;">TAMILNADU</span>
+                </h1>
+            </div>
+            
+            <!-- Button -->
+            <div style="width: 100%; text-align: center;" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                <a href="#free-trial" class="btn btn-primary" style="width: 85%; max-width: 400px; display: inline-block; font-size: 1.25rem; padding: 18px; color: white; background-color: var(--color-primary); border: none; font-weight: bold; text-transform: uppercase; box-shadow: 0 10px 20px rgba(230,0,0,0.3); border-radius: 8px;">BOOK FREE TRIAL</a>
+            </div>
+            
+        </div>
+    </header>
+
     <!-- Stats Section -->
-    <section class="container" style="position: relative; z-index: 10;">
+    <section class="container desktop-only-section" style="position: relative; z-index: 10;">
         <div class="stats-grid">
             <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
                 <div class="stat-num">25+</div>
@@ -67,6 +114,35 @@
             <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
                 <div class="stat-num">300+</div>
                 <div class="stat-label">Best Equipments in Each Branch</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Transformation Carousel -->
+    <section id="mobile-results" class="section mobile-only-section" style="padding-top: 40px; padding-bottom: 20px;" data-aos="fade-up" data-aos-duration="800">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 10px; font-size: 2rem;">REAL <span class="text-primary">RESULTS</span></h2>
+            <p style="text-align: center; color: var(--color-text-muted); margin-bottom: 25px;">Swipe to see authentic 90-day transformations</p>
+            <div class="swiper transformation-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" style="padding: 10px;">
+                        <div class="transformation-card">
+                            <span class="transformation-badge">90 Days</span>
+                            <img src="assets/before and after 1.png" alt="Genuine Transformation 1">
+                            <h3 style="color: white; font-size: 1.3rem; margin-bottom: 5px; font-family: var(--font-heading);">Fat Loss & Definition</h3>
+                            <p style="color: var(--color-text-muted); font-size: 0.95rem; margin: 0;">Achieved through our BURN program</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" style="padding: 10px;">
+                        <div class="transformation-card">
+                            <span class="transformation-badge">90 Days</span>
+                            <img src="assets/before and after 2.png" alt="Genuine Transformation 2">
+                            <h3 style="color: white; font-size: 1.3rem; margin-bottom: 5px; font-family: var(--font-heading);">Muscle Gain</h3>
+                            <p style="color: var(--color-text-muted); font-size: 0.95rem; margin: 0;">Achieved through our FORGE program</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination" style="bottom: 0;"></div>
             </div>
         </div>
     </section>
@@ -178,13 +254,13 @@
     <!-- About Burn-Out -->
     <section class="section" style="padding: 80px 0;">
         <div class="container" style="max-width: 1400px;">
-            <div style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center;">
-                <div style="flex: 1; min-width: 300px;" data-aos="fade-right">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center;" class="mobile-col-reverse">
+                <div style="flex: 1; min-width: 300px;" data-aos="fade-right" class="text-col">
                     <h2 style="color: var(--color-primary); text-transform: uppercase; font-size: 2.5rem; margin-bottom: 30px;">ABOUT BURN-OUT FITNESS STUDIO</h2>
                     <p style="color: var(--color-text-muted); font-size: 1.15rem; margin-bottom: 25px; line-height: 1.8;">In 2016, Fahad Jahangir opened a small fitness studio in Saligramam, Chennai. Not because he wanted to start a business. Because he believed Tamil Nadu deserved a gym that was honest, effective, and genuinely invested in members' transformation—not just membership fees.</p>
                     <p style="color: var(--color-text-muted); font-size: 1.15rem; margin-bottom: 25px; line-height: 1.8;">People came. They got results. They told their friends. One year later, the first franchise opened. Then another. Today, 25 locations across Tamil Nadu aren't luck—they're proof that a genuine product builds its own momentum. We're not just a gym. We're Tamil Nadu's fitness movement.</p>
                 </div>
-                <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;" data-aos="fade-left">
+                <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;" data-aos="fade-left" class="img-col">
                     <img src="assets/fahad2.jpg" alt="Fahad Jahangir" style="max-width: 100%; border-radius: 8px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
                 </div>
             </div>
@@ -194,12 +270,12 @@
     <!-- Why We're The Best -->
     <section class="section" style="padding: 80px 0;">
         <div class="container" style="max-width: 1400px;">
-            <div style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center; flex-direction: row-reverse;">
-                <div style="flex: 1; min-width: 300px;" data-aos="fade-left">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; align-items: center; flex-direction: row-reverse;" class="mobile-col-reverse">
+                <div style="flex: 1; min-width: 300px;" data-aos="fade-left" class="text-col">
                     <h2 style="color: var(--color-primary); text-transform: uppercase; font-size: 2.5rem; margin-bottom: 30px;">WHY WE'RE THE TAMIL NADU'S BEST FITNESS STUDIO</h2>
                     <p style="color: var(--color-text-muted); font-size: 1.15rem; margin-bottom: 25px; line-height: 1.8;">At Burnout Fitness Studio, transformation goes beyond weight loss and muscle gain. We believe fitness has the power to improve confidence, strengthen discipline, and create lasting positive change in every aspect of life. Through expert guidance, personalized training, and a supportive community, we help individuals break barriers, achieve their goals, and become the strongest version of themselves—both physically and mentally.</p>
                 </div>
-                <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;" data-aos="fade-right">
+                <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;" data-aos="fade-right" class="img-col">
                     <img src="assets/burn-out-anna-nagar-west-anna-nagar-west-chennai-gyms-x4htgza2ib.webp" alt="Gym Floor" style="max-width: 100%; border-radius: 8px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
                 </div>
             </div>
@@ -247,7 +323,7 @@
     </section>
 
     <!-- Pricing Section -->
-    <section id="pricing" class="section" style="background: #0f0f0f; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+    <section id="pricing" class="section desktop-only-section" style="background: #0f0f0f; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
         <div class="container">
             <h2 class="section-title">BURN-OUT GYM MEMBERSHIP PRICING</h2>
             <p class="text-center" style="margin-bottom: var(--space-md); color: var(--color-text-muted); font-size: 1.2rem;">Only Annual Plans Because Dreams are Achieved through Consistency & Determination</p>
@@ -316,6 +392,127 @@
         </div>
     </section>
 
+    <!-- Mobile Pricing Section -->
+    <section id="mobile-pricing" class="section mobile-only-section" style="background: #0f0f0f;" data-aos="fade-up" data-aos-duration="800">
+        <div class="container" style="padding-left: 0; padding-right: 0;">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 20px; font-size: 2rem; padding: 0 20px;">MEMBERSHIP <span class="text-primary">TIERS</span></h2>
+            <p style="text-align: center; color: var(--color-text-muted); margin-bottom: 20px; padding: 0 20px;">Annual plans for consistent results</p>
+            
+            <div class="swiper mobile-membership-swiper">
+                <div class="swiper-wrapper">
+                    <!-- BURN Plan -->
+                    <div class="swiper-slide">
+                        <div class="pricing-card" style="margin: 0;">
+                            <h3 class="plan-name">BURN</h3>
+                            <p class="plan-desc">Weight Loss Focus<br><br><span style="color: white; font-style: italic;">"Burn the fat. Keep the energy."</span></p>
+                            <div class="plan-price">₹18,999</div>
+                            <span class="plan-period">₹1,583 / month</span>
+                            <ul class="plan-features">
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Full Gym Access (Cardio focus)</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Zumba - 12 sessions</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Aerobics - 12 sessions</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Diet Guidance Sheet</span></li>
+                            </ul>
+                            <a href="#free-trial" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+                        </div>
+                    </div>
+                    <!-- FORGE Plan -->
+                    <div class="swiper-slide">
+                        <div class="pricing-card popular" style="margin: 0; transform: scale(1);">
+                            <div class="popular-badge">MOST POPULAR</div>
+                            <h3 class="plan-name">FORGE</h3>
+                            <p class="plan-desc">Self Improvement<br><br><span style="color: white; font-style: italic;">"Stronger body. Sharper mind."</span></p>
+                            <div class="plan-price">₹19,999</div>
+                            <span class="plan-period">₹1,666 / month</span>
+                            <ul class="plan-features">
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Full Gym Access - Unlimited</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Kickboxing - 12 sessions</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Basic Fitness Assessment</span></li>
+                            </ul>
+                            <a href="#free-trial" class="btn btn-primary" style="width: 100%;">Select Plan</a>
+                        </div>
+                    </div>
+                    <!-- PERFORM Plan -->
+                    <div class="swiper-slide">
+                        <div class="pricing-card" style="margin: 0;">
+                            <h3 class="plan-name">PERFORM</h3>
+                            <p class="plan-desc">PT + Full Gym Access<br><br><span style="color: white; font-style: italic;">"Your own coach. Your schedule."</span></p>
+                            <div class="plan-price">₹44,999</div>
+                            <span class="plan-period">₹3,749 / month</span>
+                            <ul class="plan-features">
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Full Gym Access - Unlimited</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Personal Training - 12 sessions</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Monthly Progress Check-in</span></li>
+                                <li><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Priority Slot Booking</span></li>
+                            </ul>
+                            <a href="#free-trial" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Review Carousel -->
+    <section id="mobile-reviews" class="section mobile-only-section" data-aos="fade-up" data-aos-duration="800">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 20px; font-size: 2rem;">MEMBER <span class="text-primary">STORIES</span></h2>
+            <div class="swiper review-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p style="color: white; font-style: italic; margin-bottom: 15px;">"Best gym in Ondipudur! The trainers are super supportive and the equipments are top notch. Dropped 5kgs in 2 months."</p>
+                            <strong style="color: var(--color-primary); margin: 0;">- Rahul S.</strong>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p style="color: white; font-style: italic; margin-bottom: 15px;">"Very safe environment for women. The Zumba classes are energetic and I absolutely love the vibe here."</p>
+                            <strong style="color: var(--color-primary); margin: 0;">- Priya M.</strong>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p style="color: white; font-style: italic; margin-bottom: 15px;">"Affordable pricing for premium quality. Their 90-day transformation program is genuinely effective."</p>
+                            <strong style="color: var(--color-primary); margin: 0;">- Karthik V.</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile FAQs -->
+    <section class="section mobile-only-section" style="background: var(--color-card-bg);">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 20px; font-size: 2rem;">FREQUENTLY ASKED <span class="text-primary">QUESTIONS</span></h2>
+            <div style="border: 1px solid var(--color-border); border-radius: 8px; overflow: hidden;">
+                <div style="border-bottom: 1px solid var(--color-border);">
+                    <button class="accordion-btn" style="padding: 15px; background: rgba(0,0,0,0.3); width: 100%; color: white;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block'">Do you have female-only timings? <span>▼</span></button>
+                    <div style="display: none; padding: 15px; background: #111; color: var(--color-text-muted); line-height: 1.5;">
+                        We maintain a strict safe environment for women at all times with active floor supervision, so you can comfortably train anytime without needing restricted hours.
+                    </div>
+                </div>
+                <div style="border-bottom: 1px solid var(--color-border);">
+                    <button class="accordion-btn" style="padding: 15px; background: rgba(0,0,0,0.3); width: 100%; color: white;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block'">Is personal training included? <span>▼</span></button>
+                    <div style="display: none; padding: 15px; background: #111; color: var(--color-text-muted); line-height: 1.5;">
+                        General floor guidance is provided to all members. Dedicated 1-on-1 personal training sessions are specifically included in our premium PERFORM plan.
+                    </div>
+                </div>
+                <div>
+                    <button class="accordion-btn" style="padding: 15px; background: rgba(0,0,0,0.3); width: 100%; color: white;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block'">Can I access other branches? <span>▼</span></button>
+                    <div style="display: none; padding: 15px; background: #111; color: var(--color-text-muted); line-height: 1.5;">
+                        Yes, our corporate and premium tier memberships grant you multi-studio passport access to any of our 28 facilities across Tamil Nadu.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Corporate and Combo Offers -->
     <section class="section">
         <div class="container">
@@ -349,7 +546,7 @@
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="tf-phone">Phone Number</label>
-                        <input type="tel" id="tf-phone" class="form-control" required placeholder="+91 98765 43210">
+                        <input type="tel" id="tf-phone" class="form-control" required placeholder="+91 98765 43210" pattern="^(\+91)?[0-9]{10}$" oninput="this.value = this.value.replace(/[^\d\+]/g, '')" title="Enter a 10-digit number, optionally starting with +91">
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="tf-plan">Interested In</label>
@@ -381,7 +578,7 @@
                     <ul class="footer-links">
                         <li><a href="index.html">HOME</a></li>
                         <li><a href="about.html">ABOUT</a></li>
-                        <li><a href="#">GALLERY</a></li>
+
                         <li><a href="contact.html">CONTACT</a></li>
                         <li><a href="branches.html">BRANCHES</a></li>
                     </ul>
@@ -487,5 +684,41 @@
         }
     </script>
     <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Only init heavy scripts if on mobile
+            if(window.innerWidth <= 768) {
+                // Init Transformation Swiper
+                new Swiper('.transformation-swiper', {
+                    effect: 'cards',
+                    grabCursor: true,
+                    pagination: { el: '.swiper-pagination', clickable: true },
+                });
+                
+                // Init Mobile Membership Swiper (Coverflow)
+                new Swiper('.mobile-membership-swiper', {
+                    effect: 'coverflow',
+                    grabCursor: true,
+                    centeredSlides: true,
+                    slidesPerView: 'auto',
+                    coverflowEffect: {
+                        rotate: 30,
+                        stretch: 0,
+                        depth: 100,
+                        modifier: 1,
+                        slideShadows: true,
+                    },
+                });
+
+                // Init Review Swiper
+                new Swiper('.review-swiper', {
+                    slidesPerView: 1.1,
+                    spaceBetween: 15,
+                    pagination: { el: '.swiper-pagination', clickable: true },
+                });
+            }
+        });
+    </script>
 </body>
 </html>
