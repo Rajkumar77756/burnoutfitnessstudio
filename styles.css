@@ -222,7 +222,7 @@ a:hover {
 /* CTA Banner Component */
 .cta-banner {
     position: relative;
-    background: url('assets/opengraphv2.jpg') center/cover fixed;
+    background: url('assets/opengraphv2.webp') center/cover fixed;
     padding: var(--space-3xl) 0;
     text-align: center;
     border-top: 2px solid var(--color-primary);
